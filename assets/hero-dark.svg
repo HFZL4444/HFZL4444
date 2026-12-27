@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" fill="none">
+  <defs>
+    <linearGradient id="bgDark" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="55%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(135) scale(290 190)">
+      <stop offset="0%" stop-color="#FB7299" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FB7299" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(140 205) rotate(-25) scale(340 160)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ruleGrad" x1="48" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7299"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="gridDark" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="219" rx="18" fill="url(#bgDark)" stroke="#30363D"/>
+  <rect x="1" y="1" width="898" height="218" rx="17.5" fill="url(#gridDark)"/>
+  <rect x="1" y="1" width="898" height="218" rx="17.5" fill="url(#glowPink)"/>
+  <rect x="1" y="1" width="898" height="218" rx="17.5" fill="url(#glowCyan)"/>
+
+  <!-- Minimalist geometric perch & silhouette bird motif echoing avatar -->
+  <g opacity="0.9">
+    <circle cx="772" cy="110" r="64" fill="#161F33" fill-opacity="0.65" stroke="#334155" stroke-width="1"/>
+    <circle cx="772" cy="110" r="78" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1" stroke-dasharray="4 6"/>
+    <path d="M718 144 Q768 134 832 152" stroke="#475569" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M744 62 Q760 82 752 100" stroke="#334155" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M798 56 Q806 82 820 96" stroke="#334155" stroke-width="1.4" stroke-linecap="round"/>
+    <!-- Clean minimalist perched songbird silhouette -->
+    <path d="M760 88 C765 80 777 80 781 88 C786 96 788 108 784 119 L796 134 L792 136 L777 125 C770 128 760 126 756 118 C752 110 755 97 760 88 Z" fill="#E2E8F0"/>
+    <path d="M758 91 L747 93 L757 96 Z" fill="#FB7299"/>
+    <line x1="766" y1="125" x2="764" y2="139" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="773" y1="125" x2="774" y2="139" stroke="#CBD5E1" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Kicker pill -->
+  <rect x="48" y="34" width="386" height="28" rx="14" fill="#1E293B" fill-opacity="0.78" stroke="#334155" stroke-width="1"/>
+  <circle cx="64" cy="48" r="4" fill="#FB7299"/>
+  <text x="77" y="52.5" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Cascadia Code, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">BEIJING · CUPL '25 LAW · OPEN-SOURCE BUILDER</text>
+
+  <!-- Display Name -->
+  <text x="48" y="114" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei UI, sans-serif" font-size="44" font-weight="800" letter-spacing="-1">HFZL4444</text>
+  <text x="274" y="111" fill="#64748B" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei UI, sans-serif" font-size="22" font-weight="400">/</text>
+  <text x="294" y="111" fill="#F9A8D4" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei UI, sans-serif" font-size="22" font-weight="600" letter-spacing="1">画风之灵</text>
+
+  <!-- Accent divider -->
+  <rect x="48" y="131" width="96" height="3.5" rx="1.75" fill="url(#ruleGrad)"/>
+
+  <!-- Tagline -->
+  <text x="48" y="164" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, Microsoft YaHei UI, sans-serif" font-size="16" font-weight="500">Building quiet, high-craft open-source tools where legal precision meets AI workflows.</text>
+  <text x="48" y="189" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Cascadia Code, Consolas, monospace" font-size="12">Python · MCP Servers · Antigravity Sidecars · OpenXML Typography · MIT Open Source</text>
+</svg>

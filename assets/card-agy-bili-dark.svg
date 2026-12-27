@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="236" viewBox="0 0 440 236" fill="none">
+  <defs>
+    <linearGradient id="biliTop" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7299"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="biliBg" x1="0" y1="0" x2="440" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0D1117"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="235" rx="16" fill="url(#biliBg)" stroke="#30363D"/>
+  <path d="M16 1 H424" stroke="url(#biliTop)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Icon + Title -->
+  <rect x="24" y="24" width="34" height="34" rx="9" fill="#FB7299" fill-opacity="0.16" stroke="#FB7299" stroke-opacity="0.45"/>
+  <path d="M36 35 L48 41 L36 47 Z" fill="#FB7299"/>
+  <text x="70" y="42" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="21" font-weight="800">agy-bili</text>
+  <text x="70" y="57" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">Python · MCP Server · Sidecar UI</text>
+  <rect x="366" y="26" width="50" height="22" rx="11" fill="#1E293B" stroke="#334155"/>
+  <text x="391" y="41" text-anchor="middle" fill="#6EE7B7" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700">MIT</text>
+
+  <!-- Description -->
+  <text x="24" y="88" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="500">100% read-only, transcript-first Bilibili reader &amp; visual</text>
+  <text x="24" y="108" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="13.5" font-weight="500">Sidebar workbench for Antigravity, Claude Code &amp; Codex.</text>
+
+  <!-- 2x2 Feature Chips -->
+  <rect x="24" y="128" width="190" height="28" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155"/>
+  <circle cx="38" cy="142" r="3.2" fill="#FB7299"/>
+  <text x="48" y="146" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Visual Sidecar Workbench</text>
+
+  <rect x="226" y="128" width="190" height="28" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155"/>
+  <circle cx="240" cy="142" r="3.2" fill="#38BDF8"/>
+  <text x="250" y="146" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Danmaku-Peak 6x Grid</text>
+
+  <rect x="24" y="164" width="190" height="28" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155"/>
+  <circle cx="38" cy="178" r="3.2" fill="#34D399"/>
+  <text x="48" y="182" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Direct-First Anti-Throttle</text>
+
+  <rect x="226" y="164" width="190" height="28" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#334155"/>
+  <circle cx="240" cy="178" r="3.2" fill="#FBBF24"/>
+  <text x="250" y="182" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="11.5" font-weight="600">Auto-Refresh QR Login</text>
+
+  <!-- Footer -->
+  <line x1="24" y1="206" x2="416" y2="206" stroke="#1E293B"/>
+  <text x="24" y="223" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5" font-weight="600">HFZL4444/agy-bili</text>
+  <text x="416" y="223" text-anchor="end" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11.5">View repo →</text>
+</svg>
